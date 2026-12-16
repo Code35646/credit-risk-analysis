@@ -1,0 +1,4 @@
+,AUC,Gini,KS,Brier
+Logistic (train),0.8463,0.6927,0.5379,0.1395
+Logistic (test),0.8569,0.7137,0.5722,0.1333
+Gradient boosting (test),0.8571,0.7143,0.5766,0.1314

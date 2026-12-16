@@ -1,0 +1,14 @@
+,value
+loans,1337.0
+exposure,1389344.0
+average_lgd,0.3392
+expected_loss_lifetime,170667.1565
+expected_loss_lifetime_pct,0.1228
+realised_loss,160355.0
+realised_loss_pct,0.1154
+expected_loss_12m,62140.5165
+expected_loss_12m_pct,0.0447
+irb_capital,65257.5653
+irb_capital_pct,0.047
+risk_weighted_assets,815719.5663
+average_risk_weight,0.5871
